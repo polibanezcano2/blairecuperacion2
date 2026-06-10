@@ -1,1 +1,4 @@
-soy eric
+nom: ERIC
+inicials: EFM
+estudis: DAM
+professio: ESTUDIANT

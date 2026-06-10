@@ -1,1 +1,4 @@
-participante
+nom: Pol
+inicials: PIC
+estudis: DAM
+professio: estudian
