@@ -1,4 +1,0 @@
-nom: blai
-inicials: BRV
-estudis: DAM
-professio: PROFE
